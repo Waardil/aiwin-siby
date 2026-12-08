@@ -113,28 +113,3 @@ open_to_work:  yes
 <!--                      SPOTLIGHT                                 -->
 <!-- ============================================================= -->
 
-## 🎤 Talks & writing
-
-> *"UI alerts are not a security control."* — a working thesis.
-
-<!-- ============================================================= -->
-<!--                       QUOTE                                    -->
-<!-- ============================================================= -->
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="quote"/>
-</p>
-
-<!-- ============================================================= -->
-<!--                        FOOTER                                  -->
-<!-- ============================================================= -->
-
-<p align="center">
-  <a href="https://linkedin.com/in/aiwin-siby"><img src="https://img.shields.io/badge/Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:7C3AED,100:DB2777&height=120&section=footer" width="100%"/>
-</p>
-
-<p align="center"><sub>⚡ <i>Anything the attacker can see on screen, they can delete from the screen.</i></sub></p>
