@@ -3,12 +3,12 @@
 <!-- ============================================================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,25:DB2777,50:7C3AED,75:0EA5E9,100:0B1220&height=260&section=header&text=Aiwin%20Siby&fontSize=76&fontColor=F8FAFC&fontAlignY=36&desc=Mobile%20Security%20%7C%20iOS%20Red%20Team%20%7C%20RASP%20Research&descAlignY=58&descAlign=50&descSize=18&animation=twinkling" width="100%" alt="Aiwin Siby banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,25:DB2777,50:7C3AED,75:0EA5E9,100:0B1220&height=260&section=header&text=Aiwin%20Siby&fontSize=76&fontColor=F8FAFC&fontAlignY=36&desc=Mobile%20Security%20%7C%20iOS%20Red%20Team&descAlignY=58&descAlign=50&descSize=18&animation=twinkling" width="100%" alt="Aiwin Siby banner"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/aiwin-siby">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=600&color=DB2777&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=44&lines=Mobile+Security+Researcher;Builds+%26+breaks+iOS+apps+for+a+living;RASP+%7C+SSL+Pinning+%7C+Jailbreak+Detection;Known+online+as+%22Wardil%22" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=600&color=DB2777&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=44&lines=Security+Researcher;Builds+%26+breaks+iOS+apps%22" alt="typing"/>
   </a>
 </p>
 
